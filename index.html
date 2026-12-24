@@ -1,20 +1,64 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Responsive Flexbox Layout</title>
-    <link rel="stylesheet" href="v.20.css">
+<meta charset="UTF-8">
+<style>
+body { font-family: Arial; background-color: #f2f0fa; text-align: center; }
+h1 { color: #3b2a8c; text-transform: uppercase; }
+.card {
+  position: relative;
+  display: inline-block;
+  width: 25%;               /* relative: % */
+  margin: 1rem;             /* relative: rem */
+  padding: 1em;             /* relative: em */
+  border: 2px solid purple; /* absolute: px */
+  border-radius: 15px;
+  background-color: white;
+}
+.pic {
+  height: 150px;
+  font-size: 80px;
+  line-height: 150px;
+  background-image: linear-gradient(skyblue, lavender);
+}
+.price { color: red; font-size: 1.5rem; font-weight: bold; }
+.new::before {
+  content: "New Arrival";
+  position: absolute; top: -10px; left: 0;
+  background: green; color: white; padding: 5px;
+}
+.offer::after {
+  content: "Special Offer";
+  position: absolute; top: -10px; right: 0;
+  background: red; color: white; padding: 5px;
+}
+</style>
 </head>
 <body>
-
-    <h1>Responsive Layout using CSS Flexbox</h1>
-
-    <div class="container">
-        <div class="box">Box 1</div>
-        <div class="box">Box 2</div>
-        <div class="box">Box 3</div>
-        <div class="box">Box 4</div>
-    </div>
-
+<h1>Electronics Store</h1>
+<div class="card new">
+  <div class="pic">
+📱
+</div>
+  <h2>Smartphone</h2>
+  <p>8 GB RAM, 50 MP camera</p>
+  <p class="price">Rs. 15,999</p>
+</div>
+<div class="card offer">
+  <div class="pic">
+💻
+</div>
+  <h2>Laptop</h2>
+  <p>16 GB RAM, 512 GB SSD</p>
+  <p class="price">Rs. 49,999</p>
+</div>
+<div class="card new offer">
+  <div class="pic">
+🎧
+</div>
+  <h2>Headphones</h2>
+  <p>Wireless, 30 hour battery</p>
+  <p class="price">Rs. 2,499</p>
+</div>
 </body>
 </html>
